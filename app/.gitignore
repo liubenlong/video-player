@@ -1,0 +1,10 @@
+# Generated files
+/build
+
+# Output files
+*.apk
+*.ap_
+*.aab
+
+# Local configuration
+/local.properties
